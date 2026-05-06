@@ -1,0 +1,19 @@
+# Node
+node_modules/
+
+# Expo
+.expo/
+
+# Android build outputs
+apk/
+android/
+ios/
+
+# Local env
+.env
+pfa-app/.env
+pfa-app/.env.*
+
+# OS
+.DS_Store
+Thumbs.db
